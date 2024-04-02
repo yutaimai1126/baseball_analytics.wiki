@@ -1,1 +1,1 @@
-Welcome to the baseball_analytics wiki!
+## [References](https://github.com/yutaimai1126/baseball_analytics/wiki/References)
